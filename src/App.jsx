@@ -78,7 +78,7 @@ const App = () => {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center py-4">
             <div className="text-xl font-light tracking-wider text-slate-900">
-              Samuel K. Boateng
+              SKB
             </div>
             
             {/* Desktop Menu */}
@@ -128,8 +128,15 @@ const App = () => {
       <section id="home" className="min-h-screen flex items-center justify-center relative overflow-hidden bg-gray-50">
         <div className="relative z-10 text-center max-w-4xl mx-auto px-4">
           <div className="mb-8">
-            <div className="w-24 h-24 bg-emerald-100 rounded-full flex items-center justify-center text-emerald-600 text-2xl font-light mx-auto mb-6">
+            {/* <div className="w-24 h-24 bg-emerald-100 rounded-full flex items-center justify-center text-emerald-600 text-2xl font-light mx-auto mb-6">
               SKB
+            </div> */}
+            <div className="w-24 h-24 rounded-full overflow-hidden mx-auto mb-6 mt-4 border-4 border-emerald-100 shadow-lg">
+              <img
+                src="/developer.jpg"
+                alt="Samuel K. Boateng"
+                className="w-full h-full object-cover"
+              />
             </div>
           </div>
           <h1 className="text-4xl md:text-5xl font-light mb-6 text-gray-900 tracking-tight">
