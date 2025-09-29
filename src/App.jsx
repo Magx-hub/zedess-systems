@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Github, Linkedin, Mail, ExternalLink, Menu, X, ChevronDown, BookOpen, Code, Smartphone, Users, Zap } from 'lucide-react';
+import { Github, MessageCircle, Mail, ExternalLink, Menu, X, ChevronDown, BookOpen, Code, Smartphone, Users, Zap } from 'lucide-react';
 
 const App = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -269,10 +269,11 @@ const App = () => {
               <Mail className="w-5 h-5" />
             </a>
             <a
-              href="https://linkedin.com/in/"
+              href="https://wa.me/233503606073"
               className="p-3 text-gray-400 hover:text-emerald-600 transition-colors border border-gray-200 rounded-lg hover:border-emerald-200"
+              target="_blank" rel="noopener noreferrer"
             >
-              <Linkedin className="w-5 h-5" />
+              <MessageCircle className="w-5 h-5" />
             </a>
             <a
               href="https://github.com/zedesssystems"
@@ -295,7 +296,7 @@ const App = () => {
       <footer className="py-8 border-t border-gray-100 bg-gray-100">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <p className="text-gray-800 text-sm font-light">
-            © 2025 Samuel Boateng. Built with React & Tailwind CSS
+            © 2025 Samuel Boateng.
           </p>
         </div>
       </footer>
